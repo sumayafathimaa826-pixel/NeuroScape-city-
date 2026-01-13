@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NeuroScape City Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Inter, sans-serif;
+    background:#f7f9fc;
+    color:#111827;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0; left:0; width:100%;
+    background:#ffffff;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e7eb;
+    z-index:1000;
+}
+nav h1{
+    font-size:20px;
+    font-weight:700;
+    letter-spacing:1px;
+    color:#2563eb;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:28px;
+}
+nav a{
+    text-decoration:none;
+    color:#374151;
+    font-weight:500;
+    cursor:pointer;
+}
+nav a:hover{
+    color:#2563eb;
+}
+
+/* PAGE SECTIONS */
+section{
+    min-height:100vh;
+    padding:120px 8% 80px;
+    display:none;
+}
+section.active{display:block;}
+
+/* HERO */
+.hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+    max-width:700px;
+}
+.hero p{
+    font-size:18px;
+    color:#4b5563;
+    max-width:650px;
+}
+button{
+    margin-top:30px;
+    padding:14px 26px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+button:hover{
+    background:#1e40af;
+}
+
+/* TITLES */
+.title{font-size:34px;margin-bottom:15px;}
+.subtitle{color:#4b5563;max-width:700px;margin-bottom:40px;}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border:1px solid #e5e7eb;
+    border-radius:6px;
+}
+.card h3{margin-bottom:10px;color:#2563eb;}
+.card p{color:#4b5563;font-size:15px;}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#ffffff;
+    border-top:1px solid #e5e7eb;
+    color:#6b7280;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<h1>NEUROSCAPE</h1>
+<ul>
+<li><a onclick="show('home')">Home</a></li>
+<li><a onclick="show('services')">What We Do</a></li>
+<li><a onclick="show('aibrain')">AI City Brain</a></li>
+<li><a onclick="show('about')">About</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+<div class="hero">
+<h2>Designing Cities That Understand People</h2>
+<p>
+NeuroScape City Solutions is a consultancy that helps cities become emotionally intelligent.
+We combine urban design, behavioral science, and AI-driven city systems to reduce stress,
+improve wellbeing, and create human-centered urban environments.
+</p>
+<button onclick="show('services')">Explore Our Work</button>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2 class="title">What We Do</h2>
+<p class="subtitle">
+We work with city authorities and urban planners to identify stress zones, improve public spaces,
+and design emotionally supportive environments.
+</p>
+
+<div class="grid">
+<div class="card">
+<h3>Urban Emotional Mapping</h3>
+<p>Identify where citizens experience stress, discomfort, and overcrowding using surveys and environmental data.</p>
+</div>
+
+<div class="card">
+<h3>Human-Centered Urban Design</h3>
+<p>Provide design recommendations for lighting, green spaces, walkability, and calm public areas.</p>
+</div>
+
+<div class="card">
+<h3>AI City Brain Advisory</h3>
+<p>Guide cities in implementing sensor networks and AI systems to monitor and respond to urban conditions.</p>
+</div>
+
+<div class="card">
+<h3>Policy & Strategy Consulting</h3>
+<p>Support municipalities in building long-term wellbeing-driven and sustainable city strategies.</p>
+</div>
+</div>
+</section>
+
+<!-- AI BRAIN -->
+<section id="aibrain">
+<h2 class="title">AI City Brain</h2>
+<p class="subtitle">
+Our AI City Brain framework connects sensors, crowd monitoring, and environmental systems
+to help cities react intelligently to real-world urban conditions.
+</p>
+
+<div class="grid">
+<div class="card">
+<h3>Sensor Networks</h3>
+<p>Monitor crowd density, air quality, noise, and environmental stress indicators.</p>
+</div>
+
+<div class="card">
+<h3>Real-Time Analysis</h3>
+<p>AI processes city data to detect risk zones and stress hotspots.</p>
+</div>
+
+<div class="card">
+<h3>Actionable Insights</h3>
+<p>Generates recommendations for lighting, airflow, space usage, and safety improvements.</p>
+</div>
+
+<div class="card">
+<h3>Future-Ready Cities</h3>
+<p>Builds the foundation for adaptive and emotionally responsive urban infrastructure.</p>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="title">About NeuroScape</h2>
+<p class="subtitle">
+A city-focused consultancy redefining how urban environments support mental wellbeing.
+</p>
+
+<div class="grid">
+<div class="card">
+<h3>Mission</h3>
+<p>Enhance mental wellbeing in urban environments through sustainable strategies and advanced technology.</p>
+</div>
+
+<div class="card">
+<h3>Vision</h3>
+<p>Cities where mental wellbeing and sustainable technology converge to build resilient communities.</p>
+</div>
+
+<div class="card">
+<h3>Values</h3>
+<p>Mental Wellbeing • Innovation • Sustainability • Human-Centered Design</p>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 NeuroScape City Solutions — Urban Wellbeing Consultancy
+</footer>
+
+<script>
+function show(id){
+document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
